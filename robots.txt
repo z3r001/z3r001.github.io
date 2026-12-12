@@ -1,7 +1,83 @@
-# Crawlers only ever read this file (https://z3r001.github.io/robots.txt). A robots.txt inside a
-# project folder, such as /Phantom-Flipper-Suite/robots.txt, is ignored, so both sitemaps live here.
+# robots.txt pentru z3r001.github.io (v1.0)
+# Crawlerii citesc DOAR acest fisier din radacina (/robots.txt). Un robots.txt dintr-un
+# folder de proiect, ex. /Phantom-Flipper-Suite/robots.txt, e ignorat.
+# Un singur sitemap, in radacina, cu toate paginile EN/RO din ambele proiecte.
+
+# --- Motoare de cautare, asistenti AI, previzualizari de linkuri: permis tot ---
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Googlebot-Video
+User-agent: Googlebot-News
+User-agent: Google-InspectionTool
+User-agent: GoogleOther
+User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
+User-agent: Storebot-Google
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: DuckAssistBot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Meta-ExternalAgent
+User-agent: Meta-WebIndexer
+User-agent: Meta-ExternalFetcher
+User-agent: facebookexternalhit
+User-agent: Amazonbot
+User-agent: Amzn-SearchBot
+User-agent: Amzn-User
+User-agent: MistralAI-User
+User-agent: MistralAI-Index
+User-agent: ExaSearchBot
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Slackbot
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Pinterestbot
+User-agent: Discordbot
+Allow: /
+
+# --- Scrapere, seturi de date, crawlere SEO terte: interzis ---
+User-agent: Bytespider
+User-agent: Baiduspider
+User-agent: Sogou
+User-agent: Sogou web spider
+User-agent: Sogou inst spider
+User-agent: 360Spider
+User-agent: Yisouspider
+User-agent: PetalBot
+User-agent: YandexBot
+User-agent: CCBot
+User-agent: Diffbot
+User-agent: webzio
+User-agent: Omgili
+User-agent: omgilibot
+User-agent: ImagesiftBot
+User-agent: Timpibot
+User-agent: ICC-Crawler
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Ai2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: SeznamBot
+Disallow: /
+
+# --- Orice alt bot ---
 User-agent: *
 Allow: /
 
 Sitemap: https://z3r001.github.io/sitemap.xml
-Sitemap: https://z3r001.github.io/Phantom-Flipper-Suite/sitemap.xml
