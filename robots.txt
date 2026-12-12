@@ -1,3 +1,7 @@
+# Crawlers only ever read this file (https://z3r001.github.io/robots.txt). A robots.txt inside a
+# project folder, such as /Phantom-Flipper-Suite/robots.txt, is ignored, so both sitemaps live here.
 User-agent: *
 Allow: /
+
+Sitemap: https://z3r001.github.io/sitemap.xml
 Sitemap: https://z3r001.github.io/Phantom-Flipper-Suite/sitemap.xml
